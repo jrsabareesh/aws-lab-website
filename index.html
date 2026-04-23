@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My AWS Web Server</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #f0f4f8;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+    }
+    .card {
+      background: #ffffff;
+      border-radius: 12px;
+      padding: 48px 56px;
+      text-align: center;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.10);
+      max-width: 520px;
+      width: 90%;
+    }
+    .badge {
+      display: inline-block;
+      background: #e6f1fb;
+      color: #185fa5;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 4px 14px;
+      border-radius: 20px;
+      margin-bottom: 20px;
+      letter-spacing: 0.04em;
+    }
+    h1 {
+      font-size: 28px;
+      font-weight: 700;
+      color: #1a1a2e;
+      margin-bottom: 12px;
+    }
+    p {
+      font-size: 15px;
+      color: #555;
+      line-height: 1.7;
+      margin-bottom: 10px;
+    }
+    .info-row {
+      display: flex;
+      justify-content: space-between;
+      background: #f8f9fb;
+      border-radius: 8px;
+      padding: 10px 16px;
+      margin-top: 24px;
+      font-size: 13px;
+    }
+    .info-row span:first-child { color: #888; }
+    .info-row span:last-child { color: #1a1a2e; font-weight: 600; }
+    .footer {
+      margin-top: 32px;
+      font-size: 12px;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="badge">AWS EC2 · IIS Web Server</div>
+    <h1>Hello from my Web Server!</h1>
+    <p>This page is hosted on a <strong>Windows EC2 instance</strong> running <strong>IIS</strong> on AWS Cloud.</p>
+    <p>This file was downloaded from <strong>GitHub</strong> directly to the IIS web root.</p>
+
+    <div class="info-row">
+      <span>Server</span>
+      <span>Microsoft IIS on EC2</span>
+    </div>
+    <div class="info-row">
+      <span>OS</span>
+      <span>Windows Server 2022</span>
+    </div>
+    <div class="info-row">
+      <span>Region</span>
+      <span>us-east-1</span>
+    </div>
+    <div class="info-row">
+      <span>Web Root</span>
+      <span>C:\inetpub\wwwroot\</span>
+    </div>
+
+    <div class="footer">AWS Lab 2 · Configured by me</div>
+  </div>
+</body>
+</html>
